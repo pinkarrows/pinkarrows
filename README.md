@@ -21,9 +21,3 @@
 <p align="center"
 
 
-
-<a href="https://infoslov.straw.page">strawpage</a>
-</p>
-<p align="center"
-
-  </p>
