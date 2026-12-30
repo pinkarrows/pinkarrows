@@ -16,5 +16,3 @@
 
 <p align="center"
 
-
-persona <a href=“https://github.com/lovers-arcana”>nomination account</a>
