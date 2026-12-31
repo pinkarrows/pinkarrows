@@ -20,7 +20,7 @@
 <p align="center"
 
 
-hi gift me yukari takeba and i gift back please please please pleas
+hi gift me yukari takeba (OR akechi goro) and i gift back please please please pleas
 </p>
 <p align="center"
 
