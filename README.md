@@ -2,7 +2,7 @@
 
 
 
-![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=grey)
+![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=blue)
 
 <p align="center"
 
