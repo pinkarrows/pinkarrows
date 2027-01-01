@@ -8,7 +8,7 @@
 
 <p align="center"
 
-  <a href="https://www.youtube.com/watch?v=sffHGvyq_qQ&list=RDsffHGvyq_qQ&start_radio=1">watch this</a> ok?
+  watch <a href="https://www.youtube.com/watch?v=sffHGvyq_qQ&list=RDsffHGvyq_qQ&start_radio=1">this</a> ok?
 </p>
 <p align="center"
 
