@@ -25,3 +25,10 @@ gift me yukari takeba or akechi goro i gift back please *pleas
   </p>
 
 <p align="center"
+  
+<p align="center"
+
+*is yukari takeba *self proclaimed
+
+</p>
+<p align="center"
