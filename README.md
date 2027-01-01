@@ -18,7 +18,7 @@
 
 <p align="center"
 
-gift me yukari takeba or akechi goro i gift back please *pleas
+gift me yukari takeba or akechi goro i gift back please please
 </p>
 <p align="center"
 
@@ -28,7 +28,7 @@ gift me yukari takeba or akechi goro i gift back please *pleas
   
 <p align="center"
 
-*is yukari takeba *self proclaimed
+self proclaimed yukari takeba
 
 </p>
 <p align="center"
