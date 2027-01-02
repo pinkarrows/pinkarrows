@@ -1,4 +1,3 @@
-<p align="center"
 
 ![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=gray)
 </p>
@@ -26,9 +25,11 @@ gift me yukari takeba or akechi goro i gift back please please
 
 <p align="center"
   
+<img width="720" height="480" alt="IMG_7868" src="https://github.com/user-attachments/assets/a600ff62-e1a0-439c-bb1f-72c005a5f6a1" />
+
 <p align="center"
 
-self proclaimed yukari takeba
+me and that guy
 
 </p>
 <p align="center"
