@@ -23,7 +23,3 @@ gift me yukari takeba please?
 <p align="center"
 
   </p>
-
-<p align="center"
-
-<img width="720" height="480" alt="IMG_7868" src="https://github.com/user-attachments/assets/8a527bf6-64a1-4b85-bf98-e80552f425a9" />
