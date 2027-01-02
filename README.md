@@ -18,7 +18,7 @@
 
 <p align="center"
 
-gift me yukari takeba or akechi goro i gift back please please
+gift me yukari takeba please?
 </p>
 <p align="center"
 
