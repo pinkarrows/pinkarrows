@@ -26,4 +26,4 @@ gift me yukari takeba please?
 
 <p align="center"
 
-<img width="720" height="480" alt="tumblr_09a91de53c225124642b4e02e5188f1f_418869f7_1280" src="https://github.com/user-attachments/assets/e7e2285a-f275-4f9f-8e04-dbfe74da498e" />
+<img width="720" height="480" alt="IMG_7868" src="https://github.com/user-attachments/assets/8a527bf6-64a1-4b85-bf98-e80552f425a9" />
