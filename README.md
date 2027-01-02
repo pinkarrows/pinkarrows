@@ -24,9 +24,11 @@ gift me yukari takeba or akechi goro i gift back please please
   </p>
 
 <p align="center"
-  
-<img width="720" height="480" alt="IMG_7868" src="https://github.com/user-attachments/assets/a600ff62-e1a0-439c-bb1f-72c005a5f6a1" />
 
+
+<img width="720" height="480" alt="IMG_7868" src="https://github.com/user-attachments/assets/aa1a7f71-4d8a-4cc4-9981-5bcd7ba7c112" />
+
+  
 <p align="center"
 
 me and that guy
