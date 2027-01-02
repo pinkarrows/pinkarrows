@@ -1,6 +1,6 @@
 <p align="center"
   
-![](https://komarev.com/ghpvc/?username=pinkarrows&label=cuties&color=gray)
+![](https://komarev.com/ghpvc/?username=infoslov&label=cuties&color=gray)
 </p>
 <p align="center"
 
