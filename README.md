@@ -26,7 +26,7 @@ gift me yukari takeba or akechi goro i gift back please please
 <p align="center"
 
 
-<img width="720" height="480" alt="IMG_7868" src="https://github.com/user-attachments/assets/aa1a7f71-4d8a-4cc4-9981-5bcd7ba7c112" />
+<img width="720" height="480" alt="tumblr_09a91de53c225124642b4e02e5188f1f_418869f7_1280" src="https://github.com/user-attachments/assets/e37268dd-1526-499d-b315-5cb4f224cb71" />
 
   
 <p align="center"
